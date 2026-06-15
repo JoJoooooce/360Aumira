@@ -1,0 +1,25 @@
+# 排除大文件目录
+01_1/
+01_1x6_t/
+01_6x6/
+001_6x6/
+01_12x6/
+001_12x6/
+
+# IDE配置
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# 操作系统
+.DS_Store
+Thumbs.db

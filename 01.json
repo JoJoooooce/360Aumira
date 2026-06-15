@@ -1,0 +1,920 @@
+{
+    "baseUrl": "http://localhost:36003/01_12x6/",
+    "face": 6,
+    "row": 4,
+    "col": 3,
+    "duration": 1,
+    "tiles": [
+        [
+            [
+                {
+                    "src": "face0/tile_0x0/output/tile_0_0x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": 540,
+                    "z": -480,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                },
+                {
+                    "src": "face0/tile_1x0/output/tile_0_1x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": 540,
+                    "z": 0,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                },
+                {
+                    "src": "face0/tile_2x0/output/tile_0_2x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": 540,
+                    "z": 480,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face0/tile_0x1/output/tile_0_0x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": 180,
+                    "z": -480,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                },
+                {
+                    "src": "face0/tile_1x1/output/tile_0_1x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": 180,
+                    "z": 0,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                },
+                {
+                    "src": "face0/tile_2x1/output/tile_0_2x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": 180,
+                    "z": 480,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face0/tile_0x2/output/tile_0_0x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": -180,
+                    "z": -480,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                },
+                {
+                    "src": "face0/tile_1x2/output/tile_0_1x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": -180,
+                    "z": 0,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                },
+                {
+                    "src": "face0/tile_2x2/output/tile_0_2x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": -180,
+                    "z": 480,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face0/tile_0x3/output/tile_0_0x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": -540,
+                    "z": -480,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                },
+                {
+                    "src": "face0/tile_1x3/output/tile_0_1x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": -540,
+                    "z": 0,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                },
+                {
+                    "src": "face0/tile_2x3/output/tile_0_2x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 720,
+                    "y": -540,
+                    "z": 480,
+                    "rx": 0,
+                    "ry": 270,
+                    "rz": 0
+                }
+            ]
+        ],
+        [
+            [
+                {
+                    "src": "face1/tile_0x0/output/tile_1_0x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": 540,
+                    "z": -480,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                },
+                {
+                    "src": "face1/tile_1x0/output/tile_1_1x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": 540,
+                    "z": 0,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                },
+                {
+                    "src": "face1/tile_2x0/output/tile_1_2x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": 540,
+                    "z": 480,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face1/tile_0x1/output/tile_1_0x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": 180,
+                    "z": -480,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                },
+                {
+                    "src": "face1/tile_1x1/output/tile_1_1x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": 180,
+                    "z": 0,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                },
+                {
+                    "src": "face1/tile_2x1/output/tile_1_2x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": 180,
+                    "z": 480,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face1/tile_0x2/output/tile_1_0x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": -180,
+                    "z": -480,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                },
+                {
+                    "src": "face1/tile_1x2/output/tile_1_1x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": -180,
+                    "z": 0,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                },
+                {
+                    "src": "face1/tile_2x2/output/tile_1_2x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": -180,
+                    "z": 480,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face1/tile_0x3/output/tile_1_0x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": -540,
+                    "z": -480,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                },
+                {
+                    "src": "face1/tile_1x3/output/tile_1_1x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": -540,
+                    "z": 0,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                },
+                {
+                    "src": "face1/tile_2x3/output/tile_1_2x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -720,
+                    "y": -540,
+                    "z": 480,
+                    "rx": 0,
+                    "ry": 90,
+                    "rz": 0
+                }
+            ]
+        ],
+        [
+            [
+                {
+                    "src": "face2/tile_0x0/output/tile_2_0x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": 720,
+                    "z": 540,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face2/tile_1x0/output/tile_2_1x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": 720,
+                    "z": 540,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face2/tile_2x0/output/tile_2_2x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": 720,
+                    "z": 540,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                }
+            ],
+            [
+                {
+                    "src": "face2/tile_0x1/output/tile_2_0x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": 720,
+                    "z": 180,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face2/tile_1x1/output/tile_2_1x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": 720,
+                    "z": 180,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face2/tile_2x1/output/tile_2_2x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": 720,
+                    "z": 180,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                }
+            ],
+            [
+                {
+                    "src": "face2/tile_0x2/output/tile_2_0x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": 720,
+                    "z": -180,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face2/tile_1x2/output/tile_2_1x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": 720,
+                    "z": -180,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face2/tile_2x2/output/tile_2_2x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": 720,
+                    "z": -180,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                }
+            ],
+            [
+                {
+                    "src": "face2/tile_0x3/output/tile_2_0x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": 720,
+                    "z": -540,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face2/tile_1x3/output/tile_2_1x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": 720,
+                    "z": -540,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face2/tile_2x3/output/tile_2_2x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": 720,
+                    "z": -540,
+                    "rx": 90,
+                    "ry": 0,
+                    "rz": 180
+                }
+            ]
+        ],
+        [
+            [
+                {
+                    "src": "face3/tile_0x0/output/tile_3_0x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": -720,
+                    "z": 540,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face3/tile_1x0/output/tile_3_1x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": -720,
+                    "z": 540,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face3/tile_2x0/output/tile_3_2x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": -720,
+                    "z": 540,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                }
+            ],
+            [
+                {
+                    "src": "face3/tile_0x1/output/tile_3_0x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": -720,
+                    "z": 180,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face3/tile_1x1/output/tile_3_1x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": -720,
+                    "z": 180,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face3/tile_2x1/output/tile_3_2x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": -720,
+                    "z": 180,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                }
+            ],
+            [
+                {
+                    "src": "face3/tile_0x2/output/tile_3_0x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": -720,
+                    "z": -180,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face3/tile_1x2/output/tile_3_1x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": -720,
+                    "z": -180,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face3/tile_2x2/output/tile_3_2x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": -720,
+                    "z": -180,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                }
+            ],
+            [
+                {
+                    "src": "face3/tile_0x3/output/tile_3_0x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": -720,
+                    "z": -540,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face3/tile_1x3/output/tile_3_1x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": -720,
+                    "z": -540,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                },
+                {
+                    "src": "face3/tile_2x3/output/tile_3_2x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": -720,
+                    "z": -540,
+                    "rx": -90,
+                    "ry": 0,
+                    "rz": 180
+                }
+            ]
+        ],
+        [
+            [
+                {
+                    "src": "face4/tile_0x0/output/tile_4_0x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": 540,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                },
+                {
+                    "src": "face4/tile_1x0/output/tile_4_1x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": 540,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                },
+                {
+                    "src": "face4/tile_2x0/output/tile_4_2x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": 540,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face4/tile_0x1/output/tile_4_0x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": 180,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                },
+                {
+                    "src": "face4/tile_1x1/output/tile_4_1x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": 180,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                },
+                {
+                    "src": "face4/tile_2x1/output/tile_4_2x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": 180,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face4/tile_0x2/output/tile_4_0x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": -180,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                },
+                {
+                    "src": "face4/tile_1x2/output/tile_4_1x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": -180,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                },
+                {
+                    "src": "face4/tile_2x2/output/tile_4_2x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": -180,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face4/tile_0x3/output/tile_4_0x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": -540,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                },
+                {
+                    "src": "face4/tile_1x3/output/tile_4_1x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": -540,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                },
+                {
+                    "src": "face4/tile_2x3/output/tile_4_2x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": -540,
+                    "z": -720,
+                    "rx": 0,
+                    "ry": 0,
+                    "rz": 0
+                }
+            ]
+        ],
+        [
+            [
+                {
+                    "src": "face5/tile_0x0/output/tile_5_0x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": 540,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                },
+                {
+                    "src": "face5/tile_1x0/output/tile_5_1x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": 540,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                },
+                {
+                    "src": "face5/tile_2x0/output/tile_5_2x0.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": 540,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face5/tile_0x1/output/tile_5_0x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": 180,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                },
+                {
+                    "src": "face5/tile_1x1/output/tile_5_1x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": 180,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                },
+                {
+                    "src": "face5/tile_2x1/output/tile_5_2x1.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": 180,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face5/tile_0x2/output/tile_5_0x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": -180,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                },
+                {
+                    "src": "face5/tile_1x2/output/tile_5_1x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": -180,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                },
+                {
+                    "src": "face5/tile_2x2/output/tile_5_2x2.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": -180,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                }
+            ],
+            [
+                {
+                    "src": "face5/tile_0x3/output/tile_5_0x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": -480,
+                    "y": -540,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                },
+                {
+                    "src": "face5/tile_1x3/output/tile_5_1x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 0,
+                    "y": -540,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                },
+                {
+                    "src": "face5/tile_2x3/output/tile_5_2x3.mpd",
+                    "width": "480",
+                    "height": "360",
+                    "x": 480,
+                    "y": -540,
+                    "z": 720,
+                    "rx": 0,
+                    "ry": 180,
+                    "rz": 0
+                }
+            ]
+        ]
+    ],
+    "audio": "audio/audio.mpd",
+    "ssresults": "",
+    "edits": {
+
+
+        
+        "edit": [
+            {
+                "frame": 2080,
+                "type": "gradual",
+                "region_of_interest": [
+                    {
+                        "rank": 1,
+                        "ROI_theta": 0.267
+                    }
+                ]
+            },
+            {
+                "frame": 3420,
+                "type": "gradual",
+                "region_of_interest": [
+                    {
+                        "rank": 1,
+                        "ROI_theta": 0.1077
+                    }
+                ]
+            },
+            {
+                "frame": 5600,
+                "type": "gradual",
+                "region_of_interest": [
+                    {
+                        "rank": 1,
+                        "ROI_theta": 0.87
+                    }
+                ]
+            },
+            {
+                "frame": 8290,
+                "type": "gradual",
+                "region_of_interest": [
+                    {
+                        "rank": 1,
+                        "ROI_theta": 0.69
+                    }
+                ]
+            },
+            {
+                "frame": 10360,
+                "type": "gradual",
+                "region_of_interest": [
+                    {
+                        "rank": 1,
+                        "ROI_theta": 0.505
+                    }
+                ]
+            }
+        ]
+    }
+}
